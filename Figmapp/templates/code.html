@@ -1,0 +1,94 @@
+{% extends "base.html" %}
+{% load static %}
+
+{% block title %}Code barre{% endblock title %}
+
+{% block content %}
+
+<div class="container">
+    <div  class=" shadow-sm p-3 mb-5 bg-white rounded  mx-auto " style="width: 36%;"><br>
+
+
+        <h6>Appuyez sur l’icône du code-barres de l’élément souhaité pour obtenir le code-barres</h6>
+       <div class="row g-3">
+        <div class="col-12 ">
+        <div class="card flex-row align-items-center justify-content-between " style="background-color: rgb(250, 250, 250);">
+            <img src="{% static "media/image.png" %}" alt="" style="width: 45px;" >
+            <p class="mb-1">Code de pièce 1656446</p>
+            <i class="fa-solid fa-qrcode" style="width: 45px;" ></i>
+        </div>
+        <div class="card  align-items-center justify-content-between " >
+            <p class="mb-1">Appareil Numerique Mobile 150  kg  16 cm3  </p> 
+            <p class="text-muted">Ces packages sont de la marque Samsung.</p>
+        </div>
+        </div>
+
+        </div><br>
+
+
+
+
+
+       <div class="row g-3">
+        <div class="col-12 ">
+        <div class="card flex-row align-items-center justify-content-between " style="background-color: rgb(250, 250, 250);">
+            <img src="{% static "media/image.png" %}" alt="" style="width: 45px;" >
+            <p class="mb-1">Code de pièce 1656446</p>
+            <i class="fa-solid fa-qrcode" style="width: 45px;" ></i>
+        </div>
+        <div class="card  align-items-center justify-content-between " >
+            <p class="mb-1">Appareil Numerique Mobile 150  kg  16 cm3  </p> 
+            <p class="text-muted">Ces packages sont de la marque Samsung.</p>
+
+             <div class="col-12 ">
+             <div class="card mx-auto flex-row justify-content-between" style="width: 95%;">
+                <p>Partie 1515</p>
+                <p class="text-center">Appareil Numerique Mobile </p>
+                <i class="fa-solid fa-qrcode " style="width: 45px; color: rgb(255, 206, 56)" ></i>
+            </div>
+            </div><br>
+
+            <div class="col-12 ">
+             <div class="card mx-auto flex-row justify-content-between" style="width: 95%;">
+                <p>Partie 1515</p>
+                <p class="text-center">Appareil Numerique Mobile </p>
+                <i class="fa-solid fa-qrcode " style="width: 45px; " ></i>
+            </div>
+            </div><br>
+        </div><br>
+
+        <div class="d-flex mx-auto">
+            <button type="button" class="btn btn-light ms-4">Obtenez tout</button>
+            <button type="button" class="btn btn-warning ms-2" style="color: white;"><a href="{% url 'accueil' %}" style=" color: white; text-decoration:none">Terminez</a></button>
+
+
+        </div>
+
+           
+        </div>
+
+        </div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    </div>
+</div>
+
+
+
+
+
+
+
+{% endblock content %}

@@ -1,0 +1,80 @@
+{% extends "base.html" %}
+{% load static %}
+{% block title %}NewOrder{% endblock title %}
+{% block content %}
+
+
+    <div class="container">
+    <div class=" shadow-sm p-3 mb-5 bg-white rounded  mx-auto " style="width: 37%;">         
+
+            <div class="d-flex align-items-center justify-content-between">
+            <img src="{% static "media/cadeau.png" %}" alt="" style="width: 50px">
+            <h6>New Order Anonymous</h6>
+            <img src="{% static "media/fermer.png" %}" alt="" style="width: 50px">
+            </div>
+
+
+
+
+            <div class="d-flex">
+
+                <div>
+                <img src="{% static "media/bare.png" %}" alt="" style="width: 50px">
+
+                </div>
+                <div><br>
+                    <p><strong>Expéditrice</strong></p> 
+
+                    <p class="mb-1 text-muted">Sokhna Diarra (+221 000 00 00)</p>    
+
+                    <p class="mb-1 text-muted">La destination de ce colis est l’Sénégal et ...</p>  
+                        <div class=" mb-1 d-flex align-items-center ">
+                            <img src="{% static "media/lien.png" %}" alt="" >
+                            <p class="mb-0" style="color: rgb(255, 206, 56)">1 fichier joint</p>
+                        </div>  <br>
+
+                    <p><strong>Information sur l’expediteur</strong></p>
+                    <p class="mb-1 text-muted">Categorie box digital Mobile</p>           
+                    <p class="mb-1 text-muted">Categorie box digital Mobile </p>  
+                    <p class="mb-1 text-muted">le forfait comprend 5 pieses catégorie ordinateur </p>
+                    <p class="mb-1 text-muted"> le forfait comprend 5 pieses catégorie ordinateur</p>
+
+                        <div class="d-flex align-items-center ms-0 p-0 m-0">
+                            <img src="{% static "media/plus.png" %}" alt=""  >
+                            <p class="mb-1 ms-0" style="color: rgb(255, 206, 56)">Entrer </p>
+                        </div><br>
+                    
+                    <h5>Assurance Barcode</h5> 
+                        <div class=" ms-0 d-flex align-items-center">
+                            <img src="{% static "media/regard.png" %}" alt="" >
+                            <p class="mb-0"><a href="{% url 'code' %}" style=" color: grey; text-decoration:none">Monter  et recevoir</a></p>
+                        </div>
+                          
+                    <p class="ms-3 text-muted">Fin de l’operation</p> 
+
+
+
+    
+
+
+
+
+
+
+         
+
+
+                </div>
+            </div>
+
+
+
+
+        </div>
+    </div>
+
+
+
+
+
+{% endblock content %}

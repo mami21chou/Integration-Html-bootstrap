@@ -1,0 +1,28 @@
+{% extends "base.html" %}
+{% load static %}
+{% block title %}accueil{% endblock  %}
+
+{% block content %}
+    <div class="container shadow-sm p-3 mb-5 bg-white rounded">
+        <div class="text-center">
+            <img src="{% static 'media/bonhomme.png' %}" style="height:260px"  id="bonhomme">
+            
+            <h4 class="fw-bold mb-3" style="color: rgb(255, 206, 56)">
+                Enregistrement des <br> commandes anonymes
+            </h4>
+            <h4 class="fw-bold mb-3">
+            L’entrepôt de Sénégal <br> a été enregistré avec <br> succès
+            </h4>
+
+          
+            <button type="button" class="btn btn-warning btn-lg px-4 mb-5" style="color: white" >
+               <strong><a href="{% url 'home' %}" style=" color: white; text-decoration:none"> Retourner à la page d'accueil </a></strong>
+            </button>
+            
+            <p class="text-muted small mt-5">
+                Version 1.0.0 Développer par Coach Souris
+            </p>
+        </div>
+    </div>
+
+{% endblock  %}

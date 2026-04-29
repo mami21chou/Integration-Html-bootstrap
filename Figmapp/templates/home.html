@@ -1,0 +1,84 @@
+{% extends "base.html" %}
+{% load static %}
+
+{% block title %}Home{% endblock  %}
+
+{% block content %}
+
+<div class=" container justify-content-center ">
+    <div class="  shadow-sm p-3 mb-5 bg-white rounded  text-center mx-auto " style="width: 32%;" >
+
+            <div>
+                <div class="icone d-flex justify-content-between" >
+                    <img src="{% static "media/menu.png" %}" alt="" class="p-2">
+                    <img src="{% static "media/notif.png" %}" alt="" class="p-2">
+                </div>
+                <div class="d-flex justify-content-center ">
+                    <img src="{% static "media/profil.png" %}" alt="" style="height:80px">
+                    <div>
+                    <h6><span>Bonjour<i class="fa-regular fa-hand-spock" style="color: rgb(255, 206, 56)"></i> </span><br>Modou Gningue GUEYE </h6>
+                    <p><i class="fa-solid fa-location-dot" style="color: rgb(255, 206, 56)"></i >Diamous</p>
+                    </div>    
+                </div>
+            </div>
+        
+
+    <div class="row g-3">
+        <div class="col-6">
+            <div class="card text-center h-100 ">
+                <div class="card-body">
+                    <p class="card-text fw-bold mb-2 text-muted"><a href="{% url 'commande' %}" style="color:grey; text-decoration:none">Commande Anonyme</a> </p>
+                    <img src="{% static "media/cadeau.png" %}" alt="" style="height: 50px;">
+                </div>
+            </div>
+        </div>
+        <div class="col-6">
+            <div class="card text-center h-77  ">
+                <div class="card-body">
+                    <p class="card-text fw-bold mb-9 text-muted">Vérification des Commandes</p>
+                    <img src="{% static "media/kdocall.png" %}" alt="" style="height: 50px;">
+                </div>
+            </div>
+        </div>
+    </div>
+
+
+<p class="mt-4">Activites Recentes</p>
+
+
+
+<div class=" card  flex-row justify-content-between align-items-center " style="background-color:rgb(255, 206, 56)">
+    <img src="{% static "media/recherche.png" %}" alt="" style="width: 50px;">
+    <p class="mb-1">Vous avez verifier <br>12 Colis</p>
+    <img src="{% static "media/suprose.png" %}" alt="" style="width: 50px;">
+</div>
+
+<div class="mt-2  card flex-row justify-content-between align-items-center " style="background-color: rgb(237, 237, 237)">
+    <img src="{% static "media/defaut.png" %}" alt="" style="width: 50px;">
+    <p><strong> Defaut d'enregistrement </strong> <br>La description</p>
+    <img src="{% static "media/supwhite.png" %}" alt="" style="width: 50px;">
+</div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+</div> 
+</div>
+
+
+
+
+{% endblock %}

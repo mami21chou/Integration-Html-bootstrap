@@ -1,0 +1,37 @@
+{% extends "base.html" %}
+{% load static %}
+
+{% block title %}Commande anonyme{% endblock %}
+
+{% block content %}
+
+<div class="container">
+    <div class=" shadow-sm p-3 mb-5 bg-white rounded  text-center mx-auto " style="width: 35%;">
+
+        <div>
+            <img src="{% static "media/cadeau.png" %}" alt="">
+            <h4>Commande anonyme</h4>
+            <p style="color: grey;" >Cher operateur , avant d’enregistrer une nouvelle <br> commande, assurez-vous de </p>
+        </div>   
+
+        <div class="d-flex gap-0">
+            <img src="{% static "media/barre.png" %}" alt="">
+            <div class="ms-0 align-items-start">
+                <h4>Informations sur l'expediteur</h4>
+                <h4 ><a href="{% url 'formulaire' %}" style="color: rgb(255, 206, 56); text-decoration:none">+Wntrer</a></h4>
+                <p style="color: grey;" class="mt-4">Informations sur l’expediteur</p>
+                <p style="color: grey;"  class="mt-3">Emissions des codes barres</p> 
+                <p style="color: grey;"  class="mt-4">Fin de l’operation </p>
+
+            </div>
+
+        </div>
+
+
+
+    </div>
+
+</div>
+
+{% endblock content %}
+
